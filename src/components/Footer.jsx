@@ -9,7 +9,7 @@ export default function Footer() {
         <p>Thoughtful work, built one step at a time.</p>
         <div className="footer-right">
           <a href={personalInfo.github} target="_blank" rel="noreferrer" aria-label="GitHub"><Github size={17} /></a>
-          <a href="#contact" aria-label="LinkedIn profile placeholder" title="Add LinkedIn profile URL"><Linkedin size={17} /></a>
+          <a href={personalInfo.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn"><Linkedin size={17} /></a>
           <a className="back-top" href="#home">BACK TO TOP <ArrowUp size={13} /></a>
         </div>
         <span className="footer-copyright">© {new Date().getFullYear()} S. Darmika</span>

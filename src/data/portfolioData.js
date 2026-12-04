@@ -4,7 +4,7 @@ export const personalInfo = {
   about:
     "Backend developer and aspiring software engineer working with Python, APIs, databases, and modern web technologies. Featured projects: MealMate and ZeroWasteBite.",
   github: "https://github.com/darmikananthan1018-sudo",
-  linkedin: "",
+  linkedin: "https://www.linkedin.com/in/darmika-sunmugananthan",
   email: "",
 };
 

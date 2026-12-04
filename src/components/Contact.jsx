@@ -8,6 +8,7 @@ import {
   UserRound,
 } from "lucide-react";
 import SectionHeading from "./SectionHeading";
+import { personalInfo } from "../data/portfolioData";
 
 const contactDetails = [
   {
@@ -29,8 +30,8 @@ const contactDetails = [
   },
   {
     label: "LinkedIn",
-    value: "linkedin.com/in/darmika-sunmukanathan-darmika-sunmukanathan-05b0a341a",
-    href: "https://linkedin.com/in/darmika-sunmukanathan-darmika-sunmukanathan-05b0a341a",
+    value: "linkedin.com/in/darmika-sunmugananthan",
+    href: personalInfo.linkedin,
     external: true,
     Icon: Linkedin,
   },

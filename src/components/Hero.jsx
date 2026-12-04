@@ -38,7 +38,7 @@ export default function Hero() {
             <a href={personalInfo.github} target="_blank" rel="noreferrer" aria-label="GitHub">
               <Github size={18} />
             </a>
-            <a href="#contact" aria-label="LinkedIn profile placeholder" title="Add LinkedIn profile URL">
+            <a href={personalInfo.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn">
               <Linkedin size={18} />
             </a>
             <a href="#contact" aria-label="Email contact placeholder" title="Add email address">
